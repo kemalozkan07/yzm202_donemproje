@@ -1,0 +1,18 @@
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest ve Test Kapsamı (Coverage) dosyaları
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Sanal ortam (Virtual Environment)
+venv/
+.venv/
+env/
+
+# VS Code özel ayarları
+.vscode/
